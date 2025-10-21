@@ -1,0 +1,91 @@
+    # Logs
+    *.log
+    logs/
+
+    # Dependency directories
+    node_modules/
+    vendor/
+
+    # Build output
+    dist/
+    build/
+
+    # Environment variables
+    .env
+
+    # IDE files
+    .vscode/
+    .idea/
+    coverage/
+.DS_Store
+node_modules
+dist/hello.js
+dist/hello.js.map
+dist/authSecurity/auth.js
+dist/authSecurity/auth.js.map
+dist/authSecurity/authMiddleware.js
+dist/authSecurity/authMiddleware.js.map
+dist/authSecurity/cookiesSessions.js
+dist/authSecurity/cookiesSessions.js.map
+dist/authSecurity/errHandling.js
+dist/authSecurity/errHandling.js.map
+dist/authSecurity/identityBasics.js
+dist/authSecurity/identityBasics.js.map
+dist/authSecurity/jwt.js
+dist/authSecurity/jwt.js.map
+dist/authSecurity/keySecrets.js
+dist/authSecurity/keySecrets.js.map
+dist/authSecurity/secMiddleware.js
+dist/authSecurity/secMiddleware.js.map
+dist/filesStreamsEvents/bufferEncodings.js
+dist/filesStreamsEvents/bufferEncodings.js.map
+dist/filesStreamsEvents/events.js
+dist/filesStreamsEvents/events.js.map
+dist/filesStreamsEvents/fileBasics.js
+dist/filesStreamsEvents/fileBasics.js.map
+dist/filesStreamsEvents/hello.txt
+dist/filesStreamsEvents/jsonHandling.js
+dist/filesStreamsEvents/jsonHandling.js.map
+dist/filesStreamsEvents/pipingTransform.js
+dist/filesStreamsEvents/pipingTransform.js.map
+dist/filesStreamsEvents/readStreams.js
+dist/filesStreamsEvents/readStreams.js.map
+dist/filesStreamsEvents/watc
+dist/filesStreamsEvents/watchers.js
+dist/filesStreamsEvents/watchers.js.map
+dist/filesStreamsEvents/writableStreams.js
+dist/filesStreamsEvents/writableStreams.js.map
+dist/foundations/debug.js
+dist/foundations/debug.js.map
+dist/foundations/errorHandling.js
+dist/foundations/errorHandling.js.map
+dist/foundations/extras.js
+dist/foundations/extras.js.map
+dist/foundations/signalLifecycle.js
+dist/foundations/signalLifecycle.js.map
+dist/foundations/signalsLifecycle.js
+dist/foundations/signalsLifecycle.js.map
+dist/foundations/tsNode.js
+dist/foundations/tsNode.js.map
+dist/httpRest/errRes.js
+dist/httpRest/errRes.js.map
+dist/httpRest/hloExpress.js
+dist/httpRest/hloExpress.js.map
+dist/httpRest/logMeterics.js
+dist/httpRest/logMeterics.js.map
+dist/httpRest/logMetrics.js
+dist/httpRest/logMetrics.js.map
+dist/httpRest/middleware.js
+dist/httpRest/middleware.js.map
+dist/httpRest/restPatterns.js
+dist/httpRest/restPatterns.js.map
+dist/httpRest/Routing.js
+dist/httpRest/Routing.js.map
+dist/httpRest/validation.js
+dist/httpRest/validation.js.map
+dist/httpRest/vDocs.js
+dist/httpRest/vDocs.js.map
+dist/utils/greet.js
+dist/utils/greet.js.map
+.vscode/launch.json
+.env
